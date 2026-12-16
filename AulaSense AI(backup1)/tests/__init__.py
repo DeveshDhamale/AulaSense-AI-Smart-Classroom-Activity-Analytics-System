@@ -1,0 +1,1 @@
+# CLASSMATE AI test suite
