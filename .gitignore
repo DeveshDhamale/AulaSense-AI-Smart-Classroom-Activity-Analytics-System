@@ -1,0 +1,34 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.log
+data/logs/
+data/mplconfig/
+uploaded_videos/
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and temporary files
+.idea/
+.vscode/
+*.log
+
+# Generated/private application data
+data/logs/
+data/mplconfig/
+data/feedback/
+data/*.db
+uploaded_videos/
